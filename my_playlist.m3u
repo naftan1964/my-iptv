@@ -10,7 +10,7 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 #EXTINF:-1 tvg-id="162" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/9081748a3202bdd11154e1c109ce44ec9befcf54.png" group-title="📡Эфирные",НТВ HD
 #EXTGRP:📡Эфирные
-http://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/mono.m3u8
+https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="711" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/20f1bddab03c01991592fc1a154f15ddb3b2e354.png" catchup="default" catchup-days="14" catchup-source="http://live.ru-tv.site/8152/video-${start}-${duration}.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf" timeshift="14" group-title="📡Эфирные",★ Россия 1 HD
 #EXTGRP:📡Эфирные
 http://live.ru-tv.site/8152/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
@@ -20,30 +20,30 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 #EXTINF:-1 tvg-id="711" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/20f1bddab03c01991592fc1a154f15ddb3b2e354.png" group-title="📡Эфирные",Россия 1 HD
 #EXTGRP:📡Эфирные
 http://176.113.48.221:8986/90
-#EXTINF:-1 tvg-id="711" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/20f1bddab03c01991592fc1a154f15ddb3b2e354.png" group-title="📡Эфирные",РОССИЯ 1 HD (2)
+#EXTINF:-1 tvg-id="711" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/20f1bddab03c01991592fc1a154f15ddb3b2e354.png" group-title="📡Эфирные",Россия 1 HD (2)
 #EXTGRP:📡Эфирные
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478580
+https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 #EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" catchup="default" catchup-days="14" catchup-source="http://live.ru-tv.site/8150/video-${start}-${duration}.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf" timeshift="14" group-title="📡Эфирные",★ Первый канал HD
 #EXTGRP:📡Эфирные
 http://live.ru-tv.site/8150/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
 #EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Первый канал (Архив)
 #EXTGRP:📡Эфирные
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" group-title="📡Эфирные",ПЕРВЫЙ КАНАЛ HD
+#EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" group-title="📡Эфирные",Первый канал HD
+#EXTGRP:📡Эфирные
+http://95.181.17.26/dvr01/hd1/1kanal_hd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA3OjU0OjQ1IFBNJmhhc2hfdmFsdWU9TjdCeFhBY3UwTUxyVWQ2Z3owSUc0dz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+#EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" group-title="📡Эфирные",ПЕРВЫЙ КАНАЛ HD (2)
 #EXTGRP:📡Эфирные
 http://line.krishkaz.com:80/peterwanke/5F92DC/73244
-#EXTINF:-1 tvg-id="146" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a9a40cbba064bce348a8db9114a8d55b9159bc65.png" group-title="📡Эфирные",Первый канал HD (2)
-#EXTGRP:📡Эфирные
-http://95.181.17.26/dvr01/hd1/1kanal_hd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA4OjA3OjAzIEFNJmhhc2hfdmFsdWU9WFpHcXovYVBTY1JocEFsd1dXSU9IZz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/8a5dcf601661a82bf7cd02afb45589bd746f3d82.png" catchup="default" catchup-days="14" catchup-source="http://live.ru-tv.site/8312/video-${start}-${duration}.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf" timeshift="14" group-title="📡Эфирные",★ РЕН ТВ HD (2)
 #EXTGRP:📡Эфирные
 http://live.ru-tv.site/8312/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
-#EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/8a5dcf601661a82bf7cd02afb45589bd746f3d82.png" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Рен ТВ (Архив)
-#EXTGRP:📡Эфирные
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/8a5dcf601661a82bf7cd02afb45589bd746f3d82.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",РЕН ТВ
 #EXTGRP:📡Эфирные
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/8a5dcf601661a82bf7cd02afb45589bd746f3d82.png" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Рен ТВ (Архив)
+#EXTGRP:📡Эфирные
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="18" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/8a5dcf601661a82bf7cd02afb45589bd746f3d82.png" group-title="📡Эфирные",РЕН ТВ HD
 #EXTGRP:📡Эфирные
 http://line.krishkaz.com:80/peterwanke/5F92DC/61665
@@ -52,10 +52,10 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/61665
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 tvg-id="4661" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/06be897cf468ad71f77890859c542ae300e674bb.png" group-title="📡Эфирные",Звезда Плюс
 #EXTGRP:📡Эфирные
-http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v2a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="4661" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/06be897cf468ad71f77890859c542ae300e674bb.png" group-title="📡Эфирные",Звезда Плюс (2)
-#EXTGRP:📡Эфирные
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="4661" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/06be897cf468ad71f77890859c542ae300e674bb.png" group-title="📡Эфирные",Звезда плюс (2)
+#EXTGRP:📡Эфирные
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="405" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/650200127e7c0b044485df1ff8c2e6801b7c4de2.png" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Звезда (Архив)
 #EXTGRP:📡Эфирные
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
@@ -64,7 +64,7 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
 #EXTINF:-1 tvg-id="405" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/650200127e7c0b044485df1ff8c2e6801b7c4de2.png" group-title="📡Эфирные",Звезда HD
 #EXTGRP:📡Эфирные
-http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="3357" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/b4d9b938877d750a76c0d1a3d88306ad50cb1577.png" catchup="default" catchup-days="14" catchup-source="http://live.ru-tv.site/8707/video-${start}-${duration}.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf" timeshift="14" group-title="📡Эфирные",★ Мосфильм. Золотая коллекция (2)
 #EXTGRP:📡Эфирные
 http://live.ru-tv.site/8707/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
@@ -82,10 +82,10 @@ http://cdntv.online/high/wkb8rh2jd6/1032.mpeg
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2087/index.m3u8
 #EXTINF:-1 tvg-id="2430" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a19727b23bf3ab20297e4ea4628272c4d3212957.png" group-title="📡Эфирные",Оружие (2)
 #EXTGRP:📡Эфирные
-http://194.158.222.36:6093/
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2087/index.m3u8
 #EXTINF:-1 tvg-id="2430" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a19727b23bf3ab20297e4ea4628272c4d3212957.png" group-title="📡Эфирные",Оружие (3)
 #EXTGRP:📡Эфирные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2087/index.m3u8
+http://194.158.222.36:6093/
 #EXTINF:-1 tvg-id="2762" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e0fc066b5c9b2c474ef52a808f0a630cce22dcef.png" group-title="📡Эфирные",Т24
 #EXTGRP:📡Эфирные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/5047/index.m3u8
@@ -95,12 +95,12 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP
 #EXTINF:-1 tvg-id="2762" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e0fc066b5c9b2c474ef52a808f0a630cce22dcef.png" group-title="📡Эфирные",Т24 (3)
 #EXTGRP:📡Эфирные
 http://178.134.1.158:8081/t24/index.m3u8
-#EXTINF:-1 tvg-id="726" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7fa7cae6b475381fb2d6135502675dc2eed66f51.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Мир
-#EXTGRP:📡Эфирные
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 #EXTINF:-1 tvg-id="726" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7fa7cae6b475381fb2d6135502675dc2eed66f51.png" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Мир (Архив)
 #EXTGRP:📡Эфирные
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
+#EXTINF:-1 tvg-id="726" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7fa7cae6b475381fb2d6135502675dc2eed66f51.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="📡Эфирные",Мир
+#EXTGRP:📡Эфирные
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 #EXTINF:-1 tvg-id="726" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7fa7cae6b475381fb2d6135502675dc2eed66f51.png" group-title="📡Эфирные",МИР HD
 #EXTGRP:📡Эфирные
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478589
@@ -122,12 +122,12 @@ http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA24HD.m3u8
 #EXTINF:-1 tvg-id="334" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f3f88a4b6c0879cc5f7c445ee5825cebe7d903d0.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🚨Новостные",Москва 24
 #EXTGRP:🚨Новостные
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_MOSKOV24/variant.m3u8
-#EXTINF:-1 tvg-id="334" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f3f88a4b6c0879cc5f7c445ee5825cebe7d903d0.png" group-title="🚨Новостные",МОСКВА 24 (2)
-#EXTGRP:🚨Новостные
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478593
-#EXTINF:-1 tvg-id="334" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f3f88a4b6c0879cc5f7c445ee5825cebe7d903d0.png" group-title="🚨Новостные",Москва 24 (3)
+#EXTINF:-1 tvg-id="334" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f3f88a4b6c0879cc5f7c445ee5825cebe7d903d0.png" group-title="🚨Новостные",Москва 24 (2)
 #EXTGRP:🚨Новостные
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-id="334" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f3f88a4b6c0879cc5f7c445ee5825cebe7d903d0.png" group-title="🚨Новостные",МОСКВА 24 (3)
+#EXTGRP:🚨Новостные
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478593
 #EXTINF:-1 tvg-id="2078" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/02cdc879c1d60fb90f6e5b17c874ab4197e9faf6.png" group-title="🚨Новостные",Мир 24 HD
 #EXTGRP:🚨Новостные
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
@@ -137,24 +137,24 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478590
 #EXTINF:-1 tvg-id="2078" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/02cdc879c1d60fb90f6e5b17c874ab4197e9faf6.png" group-title="🚨Новостные",МИР 24 HD (3)
 #EXTGRP:🚨Новостные
 https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=lswkUz3NQQHnD-a8WTcTEw&e=2066519806&scheme=https
-#EXTINF:-1 tvg-id="2271" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e4de029e4607e2003a20c5826154fa9b40c8b10d.png" group-title="🚨Новостные",Известия ТВ HD
-#EXTGRP:🚨Новостные
-http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="2271" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e4de029e4607e2003a20c5826154fa9b40c8b10d.png" group-title="🚨Новостные",Известия HD
 #EXTGRP:🚨Новостные
 http://dmitry-tv.ddns.net/hls/CH_I3BECTIYAHD.m3u8
 #EXTINF:-1 tvg-id="2271" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e4de029e4607e2003a20c5826154fa9b40c8b10d.png" group-title="🚨Новостные",Известия HD (2)
 #EXTGRP:🚨Новостные
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 tvg-id="2271" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e4de029e4607e2003a20c5826154fa9b40c8b10d.png" group-title="🚨Новостные",Известия ТВ HD
+#EXTGRP:🚨Новостные
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="743" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/fc5f9782ade08228a33ebb347f22fb9f47fc3c0a.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="🚨Новостные",РБК
 #EXTGRP:🚨Новостные
 https://s91030.cdn.ngenix.net/hls/CH_R25_RBKTVHD_VLDK/variant.m3u8
 #EXTINF:-1 tvg-id="743" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/fc5f9782ade08228a33ebb347f22fb9f47fc3c0a.png" group-title="🚨Новостные",РБК HD
 #EXTGRP:🚨Новостные
 http://line.krishkaz.com:80/peterwanke/5F92DC/295389
-#EXTINF:-1 tvg-id="743" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/fc5f9782ade08228a33ebb347f22fb9f47fc3c0a.png" group-title="🚨Новостные",РБК (2)
+#EXTINF:-1 tvg-id="743" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/fc5f9782ade08228a33ebb347f22fb9f47fc3c0a.png" group-title="🚨Новостные",РБК HD (2)
 #EXTGRP:🚨Новостные
-http://5.188.221.43:8080/play/rbc_spb
+http://dmitry-tv.ddns.net/hls/CH_RBKHD.m3u8
 #EXTINF:-1 tvg-id="4458" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/1a8ad254dc5b89daa7656cd54ec98b883058e32d.png" group-title="🚨Новостные",360° Новости HD
 #EXTGRP:🚨Новостные
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v5a1/mono.m3u8
@@ -221,21 +221,21 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP
 #EXTINF:-1 tvg-id="7517" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3ca9c1a32808af6a44f9f37a8b1b8ab5c02d2664.png" group-title="🏀Спортивные",Setanta Sports 1
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/6543/index.m3u8
-#EXTINF:-1 tvg-id="2363" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a5cc15f8c430c26af67a8f43232fef2a2b458bd2.png" group-title="🏀Спортивные",Setanta Sports 2 HD
-#EXTGRP:🏀Спортивные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/270/index.m3u8
 #EXTINF:-1 tvg-id="2363" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a5cc15f8c430c26af67a8f43232fef2a2b458bd2.png" group-title="🏀Спортивные",Setanta Sports 2 HD orig
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/6542/index.m3u8
+#EXTINF:-1 tvg-id="2363" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a5cc15f8c430c26af67a8f43232fef2a2b458bd2.png" group-title="🏀Спортивные",Setanta Sports 2 HD
+#EXTGRP:🏀Спортивные
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/270/index.m3u8
 #EXTINF:-1 tvg-id="2363" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a5cc15f8c430c26af67a8f43232fef2a2b458bd2.png" group-title="🏀Спортивные",Setanta Sports 2
 #EXTGRP:🏀Спортивные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/6544/index.m3u8
-#EXTINF:-1 tvg-id="2055" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/38740fa331d78afe07c126a662a51f2c5e5a9871.png" group-title="🏀Спортивные",Viju+ Sport HD
-#EXTGRP:🏀Спортивные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2007/index.m3u8
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/6544/index.m3u8
 #EXTINF:-1 tvg-id="2055" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/38740fa331d78afe07c126a662a51f2c5e5a9871.png" group-title="🏀Спортивные",Viju+ Sport HD orig
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/5065/index.m3u8
+#EXTINF:-1 tvg-id="2055" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/38740fa331d78afe07c126a662a51f2c5e5a9871.png" group-title="🏀Спортивные",Viju+ Sport HD
+#EXTGRP:🏀Спортивные
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2007/index.m3u8
 #EXTINF:-1 tvg-id="2055" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/38740fa331d78afe07c126a662a51f2c5e5a9871.png" group-title="🏀Спортивные",Viju+ Sport orig
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/9249/index.m3u8
@@ -257,12 +257,12 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP
 #EXTINF:-1 tvg-id="4313" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e21e6a48f11bcb8efac15e83ec34d134b1717492.png" group-title="🏀Спортивные",Eurosport 2 (1080p)
 #EXTGRP:🏀Спортивные
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="4313" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e21e6a48f11bcb8efac15e83ec34d134b1717492.png" group-title="🏀Спортивные",Eurosport 2 HD
-#EXTGRP:🏀Спортивные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/234/index.m3u8
 #EXTINF:-1 tvg-id="4313" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e21e6a48f11bcb8efac15e83ec34d134b1717492.png" group-title="🏀Спортивные",Eurosport 2 HD orig
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/5076/index.m3u8
+#EXTINF:-1 tvg-id="4313" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e21e6a48f11bcb8efac15e83ec34d134b1717492.png" group-title="🏀Спортивные",Eurosport 2 HD
+#EXTGRP:🏀Спортивные
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/234/index.m3u8
 #EXTINF:-1 tvg-id="1038" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/dcbf158e0b427a859be635142537898fac2b9cbd.png" group-title="🏀Спортивные",KHL Prime FHD
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2403/index.m3u8
@@ -275,51 +275,60 @@ http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/19396/index.m3u8
 #EXTINF:-1 tvg-id="2048" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d185d4b1de5ad6b95fb145458862612ffb6439c3.png" group-title="🏀Спортивные",KHL HD
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/215/index.m3u8
-#EXTINF:-1 tvg-id="2048" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d185d4b1de5ad6b95fb145458862612ffb6439c3.png" group-title="🏀Спортивные",KHL
-#EXTGRP:🏀Спортивные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/519/index.m3u8
 #EXTINF:-1 tvg-id="2048" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d185d4b1de5ad6b95fb145458862612ffb6439c3.png" group-title="🏀Спортивные",KHL orig
 #EXTGRP:🏀Спортивные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/9250/index.m3u8
+#EXTINF:-1 tvg-id="2048" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d185d4b1de5ad6b95fb145458862612ffb6439c3.png" group-title="🏀Спортивные",KHL
+#EXTGRP:🏀Спортивные
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/519/index.m3u8
 #EXTINF:-1 tvg-id="1013" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ed18d9de41a41efcf96f23a54fd7982f2d9f6367.png" group-title="🍿Кино и сериалы",viju+ Premiere HD
 #EXTGRP:🍿Кино и сериалы
 http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 tvg-id="1013" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ed18d9de41a41efcf96f23a54fd7982f2d9f6367.png" group-title="🍿Кино и сериалы",viju+ Premiere
+#EXTGRP:🍿Кино и сериалы
+http://185.249.173.133:3333/play/a071/index.m3u8
 #EXTINF:-1 tvg-id="1012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/43881c96582aa648e80236138e99cb0966cae9ac.png" group-title="🍿Кино и сериалы",viju+ Megahit HD
 #EXTGRP:🍿Кино и сериалы
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 tvg-id="1012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/43881c96582aa648e80236138e99cb0966cae9ac.png" group-title="🍿Кино и сериалы",viju+ Megahit
 #EXTGRP:🍿Кино и сериалы
 http://185.249.173.133:3333/play/a0ao/index.m3u8
-#EXTINF:-1 tvg-id="1011" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e7db5047ba4726631ba519b5e25228ac03f00c58.png" group-title="🍿Кино и сериалы",viju+ Comedy HD
+#EXTINF:-1 tvg-id="1012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/43881c96582aa648e80236138e99cb0966cae9ac.png" group-title="🍿Кино и сериалы",viju+ megahit (2)
 #EXTGRP:🍿Кино и сериалы
-http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 tvg-id="1011" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e7db5047ba4726631ba519b5e25228ac03f00c58.png" group-title="🍿Кино и сериалы",viju+ Comedy
 #EXTGRP:🍿Кино и сериалы
 http://185.249.173.133:3333/play/a073/index.m3u8
-#EXTINF:-1 tvg-id="125" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/35f704506f04c1510598e65e86077db4dc7a5dcb.png" group-title="🍿Кино и сериалы",viju TV1000 action HD (1080p)
+#EXTINF:-1 tvg-id="1011" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e7db5047ba4726631ba519b5e25228ac03f00c58.png" group-title="🍿Кино и сериалы",Viju Comedy
 #EXTGRP:🍿Кино и сериалы
-http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 #EXTINF:-1 tvg-id="125" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/35f704506f04c1510598e65e86077db4dc7a5dcb.png" group-title="🍿Кино и сериалы",TV1000 Action HD
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/98682
-#EXTINF:-1 tvg-id="125" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/35f704506f04c1510598e65e86077db4dc7a5dcb.png" group-title="🍿Кино и сериалы",viju TV1000 action
+#EXTINF:-1 tvg-id="125" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/35f704506f04c1510598e65e86077db4dc7a5dcb.png" group-title="🍿Кино и сериалы",Viju TV1000 Action
+#EXTGRP:🍿Кино и сериалы
+http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
+#EXTINF:-1 tvg-id="125" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/35f704506f04c1510598e65e86077db4dc7a5dcb.png" group-title="🍿Кино и сериалы",viju TV1000 action (2)
 #EXTGRP:🍿Кино и сериалы
 http://185.249.173.133:3333/play/a0b1/index.m3u8
 #EXTINF:-1 tvg-id="127" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/017e28d76d8356a888874c4732826da3214d0fc3.png" group-title="🍿Кино и сериалы",TV 1000 HD
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/38200
-#EXTINF:-1 tvg-id="127" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/017e28d76d8356a888874c4732826da3214d0fc3.png" group-title="🍿Кино и сериалы",viju TV1000
-#EXTGRP:🍿Кино и сериалы
-http://185.249.173.133:3333/play/a0b2/index.m3u8
 #EXTINF:-1 tvg-id="127" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/017e28d76d8356a888874c4732826da3214d0fc3.png" group-title="🍿Кино и сериалы",TV 1000
 #EXTGRP:🍿Кино и сериалы
 http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 tvg-id="127" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/017e28d76d8356a888874c4732826da3214d0fc3.png" group-title="🍿Кино и сериалы",viju TV1000
+#EXTGRP:🍿Кино и сериалы
+http://185.249.173.133:3333/play/a0b2/index.m3u8
 #EXTINF:-1 tvg-id="267" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/b317f300f2b9cbb7fd29854cc7d43e65c822c8a8.png" group-title="🍿Кино и сериалы",TV1000 РУССКОЕ HD
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/98681
 #EXTINF:-1 tvg-id="267" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/b317f300f2b9cbb7fd29854cc7d43e65c822c8a8.png" group-title="🍿Кино и сериалы",TV1000 РУССКОЕ
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478518
+#EXTINF:-1 tvg-id="267" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/b317f300f2b9cbb7fd29854cc7d43e65c822c8a8.png" group-title="🍿Кино и сериалы",Viju TV1000 Русское
+#EXTGRP:🍿Кино и сериалы
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
 #EXTINF:-1 tvg-id="1584" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ca1fa6c09c094b05f049846d1c71fa295e2947ee.png" group-title="🍿Кино и сериалы",МУЖСКОЕ КИНО HD
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478523
@@ -332,6 +341,9 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="542" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/76c72ae621baf82de701b19f6ec31584c3d26276.png" group-title="🍿Кино и сериалы",КИНОХИТ
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/98670
+#EXTINF:-1 tvg-id="542" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/76c72ae621baf82de701b19f6ec31584c3d26276.png" group-title="🍿Кино и сериалы",Кинохит (2)
+#EXTGRP:🍿Кино и сериалы
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 tvg-id="644" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2c0f50ed59def6e353751d0f934bcbcc1404c150.png" group-title="🍿Кино и сериалы",КИНОМИКС HD
 #EXTGRP:🍿Кино и сериалы
 http://176.113.48.221:8986/67
@@ -374,13 +386,13 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/98672
 #EXTINF:-1 tvg-id="2020" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2530acd5b37ddfb0194ce9efbc33d0f17c6ebb8c.png" group-title="🍿Кино и сериалы",Дом кино Премиум
 #EXTGRP:🍿Кино и сериалы
 http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/911/index.m3u8
-#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",Дом Кино
-#EXTGRP:🍿Кино и сериалы
-http://176.113.48.221:8986/36
-#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",ДОМ КИНО (2)
+#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",ДОМ КИНО
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/98673
-#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",Дом Кино (3)
+#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",Дом Кино (2)
+#EXTGRP:🍿Кино и сериалы
+http://176.113.48.221:8986/36
+#EXTINF:-1 tvg-id="834" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/a4ea1867a2afdd1d8b5b376997909e686fa9481b.png" group-title="🍿Кино и сериалы",Дом кино (3)
 #EXTGRP:🍿Кино и сериалы
 https://streaming.thestream.cyou/live/44.m3u8
 #EXTINF:-1 tvg-id="2403" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f1d74e41912ddf7c87a5c4335aa0b0d818657a78.png" group-title="🍿Кино и сериалы",ИЛЛЮЗИОН+ HD
@@ -401,24 +413,24 @@ http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/547/index.m3u8
 #EXTINF:-1 tvg-id="1037" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c4401fe4a73c895520a9b4add92e9242f2a4412c.png" group-title="🍿Кино и сериалы",КИНО ТВ HD
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478525
+#EXTINF:-1 tvg-id="1037" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c4401fe4a73c895520a9b4add92e9242f2a4412c.png" group-title="🍿Кино и сериалы",Кино ТВ HD (2)
+#EXTGRP:🍿Кино и сериалы
+http://185.249.173.133:3333/play/a07a/index.m3u8
 #EXTINF:-1 tvg-id="1037" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c4401fe4a73c895520a9b4add92e9242f2a4412c.png" group-title="🍿Кино и сериалы",КИНО ТВ
 #EXTGRP:🍿Кино и сериалы
 http://dmitry-tv.ddns.net/hls/CH_KINOTV.m3u8
-#EXTINF:-1 tvg-id="1037" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c4401fe4a73c895520a9b4add92e9242f2a4412c.png" group-title="🍿Кино и сериалы",Кино ТВ (2)
-#EXTGRP:🍿Кино и сериалы
-https://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 tvg-id="1620" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e225672bbdf2c2831c558321349af890d7719e5e.png" group-title="🍿Кино и сериалы",Комедия
 #EXTGRP:🍿Кино и сериалы
 http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/733/index.m3u8
 #EXTINF:-1 tvg-id="1620" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e225672bbdf2c2831c558321349af890d7719e5e.png" group-title="🍿Кино и сериалы",КОМЕДИЯ (2)
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478526
-#EXTINF:-1 tvg-id="138" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/55686241abb7dc3494d354ea485de2297c0bc01c.png" group-title="🍿Кино и сериалы",КОМЕДИЙНОЕ HD
-#EXTGRP:🍿Кино и сериалы
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478530
-#EXTINF:-1 tvg-id="138" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/55686241abb7dc3494d354ea485de2297c0bc01c.png" group-title="🍿Кино и сериалы",Комедийное HD (2)
+#EXTINF:-1 tvg-id="138" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/55686241abb7dc3494d354ea485de2297c0bc01c.png" group-title="🍿Кино и сериалы",Комедийное HD
 #EXTGRP:🍿Кино и сериалы
 http://xxot9n16.megogo.xyz/iptv/T9H75A85UBLDTFZDN74YZ4G6/912/index.m3u8
+#EXTINF:-1 tvg-id="138" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/55686241abb7dc3494d354ea485de2297c0bc01c.png" group-title="🍿Кино и сериалы",КОМЕДИЙНОЕ HD (2)
+#EXTGRP:🍿Кино и сериалы
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478530
 #EXTINF:-1 tvg-id="2509" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3a44f3fa09c20d07f838cdbf24e32014b7d4b93b.png" group-title="🍿Кино и сериалы",Любимое HD
 #EXTGRP:🍿Кино и сериалы
 http://ottlinks.club/hls/kz9fw4s2jx/1149.m3u8
@@ -434,15 +446,18 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478534
 #EXTINF:-1 tvg-id="352" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2dbad4a5a86a0f4dc6915b3aa14a478e8e795d70.png" group-title="🍿Кино и сериалы",Еврокино HD (2)
 #EXTGRP:🍿Кино и сериалы
 http://85.117.61.97:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="352" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2dbad4a5a86a0f4dc6915b3aa14a478e8e795d70.png" group-title="🍿Кино и сериалы",Еврокино
+#EXTGRP:🍿Кино и сериалы
+http://178.134.1.158:8081/eurokino/index.m3u8
 #EXTINF:-1 tvg-id="309" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ae685e5da37f1a8bb23f8cbe0dfb8aa33beabf27.png" group-title="🍿Кино и сериалы",ТВ 21
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478536
 #EXTINF:-1 tvg-id="309" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ae685e5da37f1a8bb23f8cbe0dfb8aa33beabf27.png" group-title="🍿Кино и сериалы",TV 21 (576p)
 #EXTGRP:🍿Кино и сериалы
 http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1 tvg-id="309" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ae685e5da37f1a8bb23f8cbe0dfb8aa33beabf27.png" group-title="🍿Кино и сериалы",ТВ-21+
+#EXTINF:-1 tvg-id="309" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ae685e5da37f1a8bb23f8cbe0dfb8aa33beabf27.png" group-title="🍿Кино и сериалы",ТВ|21
 #EXTGRP:🍿Кино и сериалы
-http://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
+http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
 #EXTINF:-1 tvg-id="9180" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/e88f2dc5b057be0574f71c6f29f43ecbe78d7cbc.png" group-title="🍿Кино и сериалы",9-1-1 HD
 #EXTGRP:🍿Кино и сериалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/2049/index.m3u8
@@ -464,24 +479,24 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/7247/index.m3u8
 #EXTINF:-1 tvg-id="2754" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3252caff90ca05cf81e2991781c1d3381eaf74a4.png" group-title="🍿Кино и сериалы",cinema
 #EXTGRP:🍿Кино и сериалы
 http://85.117.61.84/cinema/index.m3u8
-#EXTINF:-1 tvg-id="2754" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3252caff90ca05cf81e2991781c1d3381eaf74a4.png" group-title="🍿Кино и сериалы",Cinema (2)
-#EXTGRP:🍿Кино и сериалы
-http://85.117.61.97:8000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-id="516" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f56dc22dfd21cf15a4c3612a474c8820d238def7.png" group-title="🍿Кино и сериалы",.sci-fi
 #EXTGRP:🍿Кино и сериалы
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478541
 #EXTINF:-1 tvg-id="516" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f56dc22dfd21cf15a4c3612a474c8820d238def7.png" group-title="🍿Кино и сериалы",.Sci-Fi (2)
 #EXTGRP:🍿Кино и сериалы
 http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1 tvg-id="516" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/f56dc22dfd21cf15a4c3612a474c8820d238def7.png" group-title="🍿Кино и сериалы",.sci-fi (3)
+#EXTGRP:🍿Кино и сериалы
+https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1 tvg-id="8790" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/93a968cb43d720ffea0a9075d2114040b4cc4d7b.png" group-title="🍺Кинозалы",Z!Russian HD
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31704/index.m3u8
 #EXTINF:-1 tvg-id="1114" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3a062e3211fd05f6ac9f16ec85c7ff24a2aac88f.png" group-title="🍺Кинозалы",Z!Comedy HD
 #EXTGRP:🍺Кинозалы
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14135/index.m3u8
+http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/14135/index.m3u8
 #EXTINF:-1 tvg-id="1114" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3a062e3211fd05f6ac9f16ec85c7ff24a2aac88f.png" group-title="🍺Кинозалы",Z!Comedy HD (2)
 #EXTGRP:🍺Кинозалы
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/14135/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14135/index.m3u8
 #EXTINF:-1 tvg-id="8782" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/54d19479783017fc7e9e89b2df21cd4e07646c33.png" group-title="🍺Кинозалы",Z!Thriller HD
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31693/index.m3u8
@@ -505,10 +520,10 @@ http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/31637/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31637/index.m3u8
 #EXTINF:-1 tvg-id="8761" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d8e1291c309cf776f9e2bcce94e07d7b964bfa11.png" group-title="🍺Кинозалы",VeleS Киноплёнка
 #EXTGRP:🍺Кинозалы
-http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/31638/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31638/index.m3u8
 #EXTINF:-1 tvg-id="8761" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d8e1291c309cf776f9e2bcce94e07d7b964bfa11.png" group-title="🍺Кинозалы",VeleS Киноплёнка (2)
 #EXTGRP:🍺Кинозалы
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31638/index.m3u8
+http://9ynqmie5.velstraso.top/iptv/69MMWMTC4WNS7Y/31638/index.m3u8
 #EXTINF:-1 tvg-id="8763" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2487b6ff7d5687b7930c1f5422c0d8a1a91db25b.png" group-title="🍺Кинозалы",VeleS Premiere
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/3F6EXEEA7RHP74/31641/index.m3u8
@@ -725,12 +740,12 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/15105/ind
 #EXTINF:-1 tvg-id="5360" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/ff14b8eb169577ac55d1db94537008cc81df07b0.png" group-title="🍺Кинозалы",Yosso TV Русские Фильмы
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14174/index.m3u8
-#EXTINF:-1 tvg-id="5361" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3838b6f861e8cc4ae76eadb709bc4a4846295c83.png" group-title="🍺Кинозалы",Yosso TV Советские Фильмы
-#EXTGRP:🍺Кинозалы
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14175/index.m3u8
 #EXTINF:-1 tvg-id="5361" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3838b6f861e8cc4ae76eadb709bc4a4846295c83.png" group-title="🍺Кинозалы",Yosso TV Советские Фильмы 4K
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/19435/index.m3u8
+#EXTINF:-1 tvg-id="5361" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/3838b6f861e8cc4ae76eadb709bc4a4846295c83.png" group-title="🍺Кинозалы",Yosso TV Советские Фильмы
+#EXTGRP:🍺Кинозалы
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14175/index.m3u8
 #EXTINF:-1 tvg-id="5359" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/9397f394dcbabfa4be755c885cf08c4a56f1f4b3.png" group-title="🍺Кинозалы",Yosso TV VHS
 #EXTGRP:🍺Кинозалы
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/14172/index.m3u8
@@ -793,13 +808,13 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2047/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2047/index.m3u8
 #EXTINF:-1 tvg-id="2444" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/fc60eae76f1d80169bb5015cb15cf0a97111ca7e.png" group-title="🌍Познавательные",Мужской (3)
 #EXTGRP:🌍Познавательные
-http://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+http://185.249.173.133:3333/play/a07p/index.m3u8
 #EXTINF:-1 tvg-id="7632" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c183076ef69898b036a4202cdbd77e6bad3cde20.png" group-title="🌍Познавательные",TERRA HD
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2416/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2416/index.m3u8
 #EXTINF:-1 tvg-id="7632" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c183076ef69898b036a4202cdbd77e6bad3cde20.png" group-title="🌍Познавательные",TERRA HD (2)
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2416/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2416/index.m3u8
 #EXTINF:-1 tvg-id="7632" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/c183076ef69898b036a4202cdbd77e6bad3cde20.png" group-title="🌍Познавательные",TERRA
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/230/index.m3u8
@@ -839,21 +854,21 @@ http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="325" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/04d2f337901cc997320d79671174833133167f71.png" group-title="🌍Познавательные",Discovery Channel HD
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/227/index.m3u8
+#EXTINF:-1 tvg-id="2507" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3959fe349764d5e9310043d2b2c70466b2ec2db.png" group-title="🌍Познавательные",Investigation Discovery (United States) (1080p) [Geo-blocked]
+#EXTGRP:🌍Познавательные
+http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 tvg-id="2507" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3959fe349764d5e9310043d2b2c70466b2ec2db.png" group-title="🌍Познавательные",Investigation Discovery HD
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2102/index.m3u8
 #EXTINF:-1 tvg-id="2507" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3959fe349764d5e9310043d2b2c70466b2ec2db.png" group-title="🌍Познавательные",Investigation Discovery HD (2)
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2102/index.m3u8
-#EXTINF:-1 tvg-id="2507" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3959fe349764d5e9310043d2b2c70466b2ec2db.png" group-title="🌍Познавательные",Investigation Discovery
-#EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2085/index.m3u8
 #EXTINF:-1 tvg-id="2310" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/1564759e0d2f50435a0cd4829d3f7954595e036d.png" group-title="🌍Познавательные",Первый космический HD
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/908/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/908/index.m3u8
 #EXTINF:-1 tvg-id="2310" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/1564759e0d2f50435a0cd4829d3f7954595e036d.png" group-title="🌍Познавательные",Первый космический HD (2)
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/908/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/908/index.m3u8
 #EXTINF:-1 tvg-id="2310" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/1564759e0d2f50435a0cd4829d3f7954595e036d.png" group-title="🌍Познавательные",Первый Космический HD (3)
 #EXTGRP:🌍Познавательные
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478602
@@ -899,27 +914,27 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/203/index
 #EXTINF:-1 tvg-id="277" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7e6bd12073710ec433ccc923c69da9d8200fdb06.png" group-title="🌍Познавательные",Viju History HD (2)
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/203/index.m3u8
-#EXTINF:-1 tvg-id="277" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7e6bd12073710ec433ccc923c69da9d8200fdb06.png" group-title="🌍Познавательные",viju History
+#EXTINF:-1 tvg-id="277" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/7e6bd12073710ec433ccc923c69da9d8200fdb06.png" group-title="🌍Познавательные",Viju History
 #EXTGRP:🌍Познавательные
-http://176.113.48.221:8986/40
-#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",viju+ Planet HD
-#EXTGRP:🌍Познавательные
-http://176.113.48.221:8986/98
-#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",viju+ Planet HD (2)
-#EXTGRP:🌍Познавательные
-http://176.113.48.221:8986/116
-#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",Viju+ Planet HD (3)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/162/index.m3u8
+#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",Viju+ Planet HD
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/9027/index.m3u8
+#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",viju+ Planet HD (2)
+#EXTGRP:🌍Познавательные
+http://176.113.48.221:8986/98
+#EXTINF:-1 tvg-id="2012" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/2aaa235fbe7452c691402ec38e2082daf813e06a.png" group-title="🌍Познавательные",viju+ Planet HD (3)
+#EXTGRP:🌍Познавательные
+http://176.113.48.221:8986/116
 #EXTINF:-1 tvg-id="1394" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/900d9d0f28cfab7b78230b1115a70489f63ad26d.png" group-title="🌍Познавательные",History HD
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/231/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/231/index.m3u8
 #EXTINF:-1 tvg-id="1394" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/900d9d0f28cfab7b78230b1115a70489f63ad26d.png" group-title="🌍Познавательные",History HD (2)
 #EXTGRP:🌍Познавательные
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/231/index.m3u8
-#EXTINF:-1 tvg-id="1394" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/900d9d0f28cfab7b78230b1115a70489f63ad26d.png" group-title="🌍Познавательные",HISTORY HD (3)
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/231/index.m3u8
+#EXTINF:-1 tvg-id="1394" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/900d9d0f28cfab7b78230b1115a70489f63ad26d.png" group-title="🌍Познавательные",History (United States) (720p)
 #EXTGRP:🌍Познавательные
-http://line.krishkaz.com:80/peterwanke/5F92DC/295407
+http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-id="2356" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/9552b390b92110b8703d12aa86340e3c54968876.png" group-title="🌍Познавательные",History 2 FHD
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2033/index.m3u8
@@ -931,7 +946,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/9013/index.m3u8
 #EXTINF:-1 tvg-id="1035" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/5e6a8c1ca83d955e589ad5f61e9a4a2feb2cca1a.png" group-title="🌍Познавательные",Travel+Adventure HD
 #EXTGRP:🌍Познавательные
-http://95.181.17.14/dvr02/mobile2/TravAdHD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA4OjA3OjAzIEFNJmhhc2hfdmFsdWU9WFpHcXovYVBTY1JocEFsd1dXSU9IZz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.14/dvr02/mobile2/TravAdHD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA3OjU0OjQ1IFBNJmhhc2hfdmFsdWU9TjdCeFhBY3UwTUxyVWQ2Z3owSUc0dz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 tvg-id="1035" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/5e6a8c1ca83d955e589ad5f61e9a4a2feb2cca1a.png" group-title="🌍Познавательные",Travel+Adventure
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/850/index.m3u8
@@ -971,9 +986,6 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/847/index
 #EXTINF:-1 tvg-id="2283" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3d444a607781437a0d7d55a4f416bf14f9bc5fe.png" group-title="🌍Познавательные",Дикий (2)
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/847/index.m3u8
-#EXTINF:-1 tvg-id="2283" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/d3d444a607781437a0d7d55a4f416bf14f9bc5fe.png" group-title="🌍Познавательные",Дикий (3)
-#EXTGRP:🌍Познавательные
-http://185.249.173.133:3333/play/a0ak/index.m3u8
 #EXTINF:-1 tvg-id="2484" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/10fe922e24b6db47b847284d74db898361f94f6a.png" group-title="🌍Познавательные",Дикая рыбалка HD
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2005/index.m3u8
@@ -989,6 +1001,3 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/4RX9EUEFQCUA5P/2394/inde
 #EXTINF:-1 tvg-id="2627" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/48becbc5c7f84322a9aa23bc2ade87b6f4c6311c.png" group-title="🌍Познавательные",Диалоги о рыбалке HD (2)
 #EXTGRP:🌍Познавательные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PLKYEKSX6SGE6A88XMV6FTQP/2394/index.m3u8
-#EXTINF:-1 tvg-id="2627" tvg-logo="https://raw.githubusercontent.com/Lorax121/epg_v2/main/icons/pool/48becbc5c7f84322a9aa23bc2ade87b6f4c6311c.png" group-title="🌍Познавательные",Диалоги о рыбалке
-#EXTGRP:🌍Познавательные
-http://hls.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&client=97
